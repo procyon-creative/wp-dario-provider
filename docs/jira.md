@@ -8,12 +8,6 @@
 ## Board columns
 The WPD board currently has: **Backlog → Selected for Development → In Progress → Done**. There is no QA / In Review column, so the GitHub workflow only transitions tickets to **Done** on PR merge (not to QA on PR open).
 
-## MCP Server
-- **Server:** `procyon_atlassian` (SSE)
-- **URL:** https://mcp.atlassian.com/v1/sse
-- Tools available as `mcp__procyon_atlassian__*` once Claude Code re-loads the project.
-- **Note:** Atlassian's HTTP+SSE transport is being deprecated 2026-06-30. The replacement endpoint is `https://mcp.atlassian.com/v1/mcp` (Streamable HTTP). Update before that date.
-
 ## Auth
 - **Email:** set as the `JIRA_EMAIL` repo secret. Use the Atlassian login email for procyoncreative.atlassian.net.
 - **API token:** generate at https://id.atlassian.com/manage-profile/security/api-tokens
